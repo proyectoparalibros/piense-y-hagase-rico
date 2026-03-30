@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/auth/crear-perfil/route": "app/api/auth/crear-perfil/route.js",
+  "/api/auth/verificar-pin/route": "app/api/auth/verificar-pin/route.js",
+  "/api/creditos/verificar/route": "app/api/creditos/verificar/route.js",
+  "/api/libro/chat/route": "app/api/libro/chat/route.js",
+  "/api/libro/workbook/route": "app/api/libro/workbook/route.js",
+  "/acceso/page": "app/acceso/page.js",
+  "/comprar/page": "app/comprar/page.js",
+  "/crear-perfil/page": "app/crear-perfil/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/libro/chat/page": "app/libro/chat/page.js",
+  "/libro/leer/page": "app/libro/leer/page.js",
+  "/libro/audiobook/page": "app/libro/audiobook/page.js",
+  "/libro/resumen/page": "app/libro/resumen/page.js",
+  "/libro/workbook/page": "app/libro/workbook/page.js",
+  "/libro/page": "app/libro/page.js"
+}

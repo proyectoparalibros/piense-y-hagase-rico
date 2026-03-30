@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "X-Piense-Build",
+          "value": "dark-gold-2025-03"
+        }
+      ],
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    }
+  ],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/acceso",
+      "regex": "^/acceso(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/acceso(?:/)?$"
+    },
+    {
+      "page": "/comprar",
+      "regex": "^/comprar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/comprar(?:/)?$"
+    },
+    {
+      "page": "/crear-perfil",
+      "regex": "^/crear\\-perfil(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/crear\\-perfil(?:/)?$"
+    },
+    {
+      "page": "/libro",
+      "regex": "^/libro(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/libro(?:/)?$"
+    },
+    {
+      "page": "/libro/audiobook",
+      "regex": "^/libro/audiobook(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/libro/audiobook(?:/)?$"
+    },
+    {
+      "page": "/libro/chat",
+      "regex": "^/libro/chat(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/libro/chat(?:/)?$"
+    },
+    {
+      "page": "/libro/leer",
+      "regex": "^/libro/leer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/libro/leer(?:/)?$"
+    },
+    {
+      "page": "/libro/resumen",
+      "regex": "^/libro/resumen(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/libro/resumen(?:/)?$"
+    },
+    {
+      "page": "/libro/workbook",
+      "regex": "^/libro/workbook(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/libro/workbook(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

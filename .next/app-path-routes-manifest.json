@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/auth/crear-perfil/route": "/api/auth/crear-perfil",
+  "/api/auth/verificar-pin/route": "/api/auth/verificar-pin",
+  "/api/creditos/verificar/route": "/api/creditos/verificar",
+  "/api/libro/chat/route": "/api/libro/chat",
+  "/api/libro/workbook/route": "/api/libro/workbook",
+  "/acceso/page": "/acceso",
+  "/comprar/page": "/comprar",
+  "/crear-perfil/page": "/crear-perfil",
+  "/login/page": "/login",
+  "/page": "/",
+  "/libro/chat/page": "/libro/chat",
+  "/libro/leer/page": "/libro/leer",
+  "/libro/audiobook/page": "/libro/audiobook",
+  "/libro/resumen/page": "/libro/resumen",
+  "/libro/workbook/page": "/libro/workbook",
+  "/libro/page": "/libro"
+}

@@ -1,0 +1,141 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/_not-found/page-ff390c69693541ba.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/css/7de60f931d6d2b63.css",
+      "static/chunks/app/layout-9fd667d7460b5379.js"
+    ],
+    "/api/auth/crear-perfil/route": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/api/auth/crear-perfil/route-60be933f7b0a9150.js"
+    ],
+    "/api/auth/verificar-pin/route": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/api/auth/verificar-pin/route-60be933f7b0a9150.js"
+    ],
+    "/api/creditos/verificar/route": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/api/creditos/verificar/route-60be933f7b0a9150.js"
+    ],
+    "/api/libro/chat/route": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/api/libro/chat/route-60be933f7b0a9150.js"
+    ],
+    "/api/libro/workbook/route": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/api/libro/workbook/route-60be933f7b0a9150.js"
+    ],
+    "/acceso/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/acceso/page-d9c018c298f93bcb.js"
+    ],
+    "/comprar/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/comprar/page-0a9da6d8baa185e5.js"
+    ],
+    "/crear-perfil/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/crear-perfil/page-00aa83741aa992e3.js"
+    ],
+    "/login/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/login/page-60be933f7b0a9150.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/page-60be933f7b0a9150.js"
+    ],
+    "/libro/layout": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/libro/layout-77dbed99f5dfbd3d.js"
+    ],
+    "/libro/chat/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/libro/chat/page-60be933f7b0a9150.js"
+    ],
+    "/libro/leer/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/libro/leer/page-60be933f7b0a9150.js"
+    ],
+    "/libro/audiobook/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/libro/audiobook/page-60be933f7b0a9150.js"
+    ],
+    "/libro/resumen/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/libro/resumen/page-60be933f7b0a9150.js"
+    ],
+    "/libro/workbook/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/libro/workbook/page-60be933f7b0a9150.js"
+    ],
+    "/libro/page": [
+      "static/chunks/webpack-62bcc71ae0aed5ff.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-38b49df12a94ee57.js",
+      "static/chunks/main-app-541340795f866687.js",
+      "static/chunks/app/libro/page-60be933f7b0a9150.js"
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #f5f5f5;
+  --gold: #d4af37;
+  --gold-bright: #f1c40f;
+  --muted: #888888;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@layer utilities {
+  .font-libro-display {
+    font-family: var(--font-libro-display), ui-serif, Georgia, "Times New Roman",
+      serif;
+  }
+
+  .font-libro-ui {
+    font-family: var(--font-libro-ui), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(105deg, #f1c40f 0%, #d4af37 40%, #f5e6b3 78%, #c9a227 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .libro-tab-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(212, 175, 55, 0.35) transparent;
+  }
+
+  .libro-tab-scroll::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  .libro-tab-scroll::-webkit-scrollbar-thumb {
+    background: rgba(212, 175, 55, 0.35);
+    border-radius: 999px;
+  }
+
+  /* Fondo acceso: oscuro + bokeh dorado */
+  .login-hero-wrap {
+    background-color: #0a0a0a;
+    background-image: linear-gradient(165deg, #0a0a0a 0%, #121212 45%, #0d0d0d 100%);
+  }
+
+  .login-hero-grid {
+    background-image:
+      linear-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 85% 75% at 50% 45%, black 20%, transparent 70%);
+  }
+
+  .login-blob {
+    filter: blur(64px);
+    will-change: transform;
+    animation: login-blob-drift 22s ease-in-out infinite;
+  }
+
+  .login-blob--2 {
+    animation-delay: -7s;
+    animation-duration: 26s;
+  }
+
+  .login-blob--3 {
+    animation-delay: -14s;
+    animation-duration: 19s;
+  }
+
+  .login-shimmer {
+    background: linear-gradient(
+      105deg,
+      transparent 0%,
+      rgba(212, 175, 55, 0.08) 45%,
+      rgba(241, 196, 15, 0.06) 55%,
+      transparent 100%
+    );
+    background-size: 200% 100%;
+    animation: login-shimmer 12s ease-in-out infinite;
+  }
+}
+
+@keyframes login-blob-drift {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(8%, -6%) scale(1.12);
+  }
+  66% {
+    transform: translate(-6%, 8%) scale(0.94);
+  }
+}
+
+@keyframes login-shimmer {
+  0%,
+  100% {
+    background-position: 200% 0;
+    opacity: 0.35;
+  }
+  50% {
+    background-position: -100% 0;
+    opacity: 0.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login-blob,
+  .login-shimmer {
+    animation: none !important;
+  }
+}
+
+/* Refuerzo: evita fondo claro si otro CSS o el orden de capas falla en dev */
+html {
+  background-color: #0a0a0a;
+}
+
+body {
+  background-color: #0a0a0a;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
